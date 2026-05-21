@@ -27,8 +27,11 @@ python "$SCRIPTS\auto_tag.py" --input "$RAW"
 Write-Host "`n[4/5] Kimi AI enrichment..." -ForegroundColor Yellow
 python "$SCRIPTS\enrich_with_kimi.py" --input "$RAW" --limit $LIMIT
 
-Write-Host "`n[5/5] Building Obsidian Vault..." -ForegroundColor Yellow
+Write-Host "`n[5/6] Building Obsidian Vault..." -ForegroundColor Yellow
 python "$SCRIPTS\build_vault.py" --raw "$RAW" --vault "$VAULT"
+
+Write-Host "`n[6/6] Updating Map of Content..." -ForegroundColor Yellow
+python "$SCRIPTS\update_moc.py"
 
 Write-Host "`n========================================" -ForegroundColor Green
 Write-Host " Done! Open Vault in Obsidian:" -ForegroundColor Green
