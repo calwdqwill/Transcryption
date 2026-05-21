@@ -1,0 +1,35 @@
+# === Личные данные / контент ===
+02-raw/
+03-obsidian-vault/
+
+# === Python ===
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# === Whisper модели (кэш) ===
+*.pt
+*.bin
+
+# === IDE / редакторы ===
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# === OS ===
+.DS_Store
+Thumbs.db
+
+# === Логи ===
+*.log
